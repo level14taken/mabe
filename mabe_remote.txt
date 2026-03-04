@@ -1,0 +1,7 @@
+!mkdir ~/.kaggle ~/.config/kaggle
+
+!pip install numpy pandas polars matplotlib scipy kagglehub kaggle 
+
+%%writefile ~/.kaggle/kaggle.json
+{"username": "level14taken", "key": "6548fcc2fa78c4abdb26edddc198dae0"}
+!cp ~/.kaggle/kaggle.json ~/.config/kaggle/kaggle.json
